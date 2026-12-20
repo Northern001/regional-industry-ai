@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Far Craft Atlas — Phase 1 Vertical Slice</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div><span class="eyebrow">CLAWHUNT #1724 · SYNTHETIC PHASE 1</span><h1>Far Craft Atlas</h1><p>Authorized ideas become numbered objects, traceable work orders and shared value.</p></div>
+  <div class="status"><span class="pulse"></span><span id="health">Connecting to local demo</span></div>
+</header>
+<nav aria-label="Main workflows">
+  <a href="#creative">01 Creative Workstation</a><a href="#library">02 Pattern Library</a><a href="#ordering">03 Pre-sale Ordering</a><a href="#factory">04 Factory Dispatch</a><a href="#enterprise">Enterprise AI</a><a href="#growth">Growth + IP</a>
+</nav>
+<main>
+<section id="creative" class="panel featured">
+  <div class="section-head"><div><span class="number">01</span><h2>AI Creative Workstation</h2></div><span class="badge">DETERMINISTIC DEMO · NO COMMERCIAL MODEL</span></div>
+  <div class="grid two">
+    <form id="creative-form" class="stack">
+      <label>Text concept<textarea name="prompt" required>Tidal dialogue pendant</textarea></label>
+      <div class="grid two"><label>Style<select name="style"><option>contemporary craft</option><option>minimal geometry</option><option>sculptural organic</option></select></label><label>Palette<input name="palette" value="indigo / brass"></label></div>
+      <label>Authorized reference (optional)<select name="reference_asset_id" id="reference-options"><option value="">None — text only</option></select></label>
+      <button>Generate concept + series + materials</button>
+    </form>
+    <div id="creative-result" class="result empty">Generate an original synthetic concept. Series variants and material previews will appear here.</div>
+  </div>
+</section>
+<section id="library" class="panel">
+  <div class="section-head"><div><span class="number">02</span><h2>Pattern Resource Library</h2></div><span class="badge">RIGHTS METADATA REQUIRED</span></div>
+  <div class="grid two">
+    <form id="asset-form" class="stack compact">
+      <h3>Register a synthetic asset</h3>
+      <label>Title<input name="title" value="Synthetic orbit study" required></label>
+      <label>Searchable text<textarea name="text" required>original orbital line study in brushed metal</textarea></label>
+      <label>Tags (comma separated)<input name="tags" value="orbit,metal,original"></label>
+      <label>authorization_source<input name="authorization_source" value="Original synthetic data authored for this demo" required></label>
+      <label>usage_scope<input name="usage_scope" value="Internal demo retrieval and design reference only" required></label>
+      <button>Register with rights metadata</button>
+    </form>
+    <div><form id="search-form" class="search"><input name="q" value="tidal" aria-label="Search terms"><input name="tags" placeholder="optional tags" aria-label="Tags"><button>Search</button></form><div id="asset-result" class="result"></div></div>
+  </div>
+</section>
+<section class="panel" id="manufacturability">
+  <div class="section-head"><div><span class="number">03</span><h2>Manufacturability Gate</h2></div><span class="badge">AI PRE-CHECK + CRAFT REVIEW</span></div>
+  <div class="inline"><select id="concept-select" aria-label="Concept case"></select><button id="evaluate">Run YAML rule assessment</button><button class="secondary" id="review">Craftsperson approve / record</button></div>
+  <div id="manufacturing-result" class="result empty">Ten deterministic cases include four deliberately non-manufacturable examples.</div>
+</section>
+<section id="ordering" class="panel dark">
+  <div class="section-head"><div><span class="number">04</span><h2>Pre-sale Ordering</h2></div><span class="badge">C2M · CNY CENT LEDGER</span></div>
+  <form id="order-form" class="order-bar">
+    <label>Design ID<input name="design_id" value="CON-DEMO-001" required></label>
+    <label>Industry<select name="industry"><option>jewelry</option><option>hardwood</option></select></label>
+    <label>Co-creation mode<select name="sale_mode"><option value="limited_edition">Limited edition + archive</option><option value="co_design">Co-design</option><option value="licensed_collection">Licensed collection</option></select></label>
+    <label>Quantity<input name="quantity" type="number" min="1" max="99" value="1"></label>
+    <label>Unit price (cents)<input name="unit_price_cents" type="number" min="1" value="12800"></label>
+    <button>Place pre-sale order</button>
+  </form>
+</section>
+<section id="factory" class="panel">
+  <div class="section-head"><div><span class="number">05</span><h2>Factory Dispatch → Revenue Sharing</h2></div><span class="badge">ONE TRACEABLE STATE MACHINE</span></div>
+  <div class="pipeline"><span>Order Placement</span><span>Craft Work Order</span><span>Dispatch</span><span>Quality Control</span><span>Shipment</span><span>Revenue Sharing</span></div>
+  <div class="inline"><select id="order-select" aria-label="Order"></select><button id="advance">Advance one stage</button><button id="complete">Complete happy path</button><button class="secondary" id="refund">Refund</button><button class="secondary" id="dispute">Open dispute</button><button class="secondary" id="resolve">Resolve: reinspection</button></div>
+  <div id="order-result" class="result empty">Place an order to create its work-order, QC, shipment, ledger and collection records.</div>
+</section>
+<section id="enterprise" class="panel sand">
+  <div class="section-head"><div><span class="number">06</span><h2>Two-industry Enterprise Agent</h2></div><span class="badge">SHARED CODE · YAML SWITCH</span></div>
+  <div class="inline"><select id="industry"><option value="jewelry">Jewelry</option><option value="hardwood">Hardwood</option></select><input id="agent-task" value="Check thickness and prepare approval"><button id="run-agent">Retrieve KB + run agent workflow</button></div>
+  <div id="enterprise-result" class="result empty">The same retrieval, agent and automated workflow implementation serves both industries.</div>
+</section>
+<section id="growth" class="panel">
+  <div class="section-head"><div><span class="number">07</span><h2>Global Growth + Original IP</h2></div><span class="badge">FARSIGHT · FARSOUND / ORIGINAL CHARACTERS</span></div>
+  <div class="grid two">
+    <div><h3>Multilingual inquiry → CRM</h3><p><a href="/growth/sites/en/index.html">English</a> · <a href="/growth/sites/zh-CN/index.html">简体中文</a> · <a href="/growth/sites/es/index.html">Español</a></p>
+      <form id="inquiry-form" class="stack compact"><label>Message<textarea name="message">Synthetic export consultation request</textarea></label><label>Locale<select name="locale"><option>en</option><option>zh-CN</option><option>es</option></select></label><button>Send inquiry to CRM</button></form><div id="crm-result" class="result"></div>
+    </div>
+    <div><h3>Farsight & Farsound — synthetic sample film</h3><video controls preload="metadata" width="100%" src="/ip/output/sample.mp4"></video><p class="muted">Local geometric animation + ffmpeg flite synthetic voice + subtitles. Not output from a commercial AI model.</p><div id="ip-result" class="result"></div></div>
+  </div>
+</section>
+</main>
+<footer>All records are synthetic/anonymized. Traditional guardianship is cultural inspiration only; no exclusive right over traditional prototypes or religious places is asserted.</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

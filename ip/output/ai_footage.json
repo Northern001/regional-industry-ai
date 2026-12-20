@@ -1,0 +1,10 @@
+{
+  "generator": "local-geometric-renderer-v1",
+  "synthetic_demo": true,
+  "commercial_model_called": false,
+  "resolution": [
+    640,
+    360
+  ],
+  "fps": 24
+}

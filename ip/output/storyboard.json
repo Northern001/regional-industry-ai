@@ -1,0 +1,29 @@
+[
+  {
+    "scene": "SCENE-01",
+    "action": "Farsight traces a geometric horizon while Farsound listens nearby.",
+    "frames": 96,
+    "characters": [
+      "farsight.svg",
+      "farsound.svg"
+    ]
+  },
+  {
+    "scene": "SCENE-02",
+    "action": "Farsound turns concentric listening rings toward a new path.",
+    "frames": 96,
+    "characters": [
+      "farsight.svg",
+      "farsound.svg"
+    ]
+  },
+  {
+    "scene": "SCENE-03",
+    "action": "The pair connect eye and ear motifs into an original shared emblem.",
+    "frames": 96,
+    "characters": [
+      "farsight.svg",
+      "farsound.svg"
+    ]
+  }
+]

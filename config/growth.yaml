@@ -1,0 +1,22 @@
+site:
+  brand: Far Craft Atlas (Synthetic Demo)
+  canonical_base: http://localhost:8000/growth/sites
+  locales:
+    en:
+      language_name: English
+      title: Original regional craft, made to order
+      description: Synthetic demonstration of authorized craft collaboration and flexible pre-sale ordering.
+      heading: Craft stories without borders
+      call_to_action: Send a synthetic project inquiry
+    zh-CN:
+      language_name: 简体中文
+      title: 原创区域工艺柔性定制
+      description: 授权工艺共创与预售定制的合成数据演示。
+      heading: 让原创工艺连接全球
+      call_to_action: 提交合成项目询盘
+    es:
+      language_name: Español
+      title: Artesanía original bajo pedido
+      description: Demostración sintética de colaboración artesanal autorizada y pedidos flexibles.
+      heading: Historias artesanales sin fronteras
+      call_to_action: Enviar una consulta sintética

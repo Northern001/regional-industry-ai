@@ -1,0 +1,47 @@
+profile_id: SYN-ENT-001
+synthetic: true
+enterprise_alias: Synthetic Jewelry-Hardwood Cooperative A
+industries: [jewelry, hardwood]
+sites:
+  - site_alias: Demo Studio North
+    processes: [filigree, enamel]
+    equipment: [SYN-CAST-01]
+  - site_alias: Demo Workshop East
+    processes: [cnc_relief, hand_finish]
+    equipment: [SYN-CNC-02]
+roles:
+  sponsor: operations_owner_role
+  craft_approver: senior_craft_role
+  quality_approver: quality_role
+  data_steward: data_steward_role
+requirements:
+  - id: REQ-01
+    need: Reduce avoidable design-to-work-order rework
+    decomposition: [authorized_asset_intake, yaml_precheck, human_craft_review]
+    baseline: synthetic 10-case fixture
+    acceptance: 10 of 10 outcomes match hand-maintained rules
+  - id: REQ-02
+    need: Trace custom order and export inquiry
+    decomposition: [c2m_state_machine, qc_gate, revenue_ledger, multilingual_crm]
+    baseline: synthetic happy path plus refund and dispute
+    acceptance: all states and amounts reconcile in automated tests
+systems:
+  - alias: Synthetic order sheet
+    owner_role: data_steward_role
+    fields_allowed: [design_id, quantity, amount_cents, status, contact_alias]
+    fields_denied: [personal_name, phone, email, home_address, factory_secret, production_CAD]
+data_boundary:
+  inbound: synthetic or anonymized approved fields only
+  storage: local in-memory demo, reset on restart
+  outbound: no external API, no external publication
+acceptance:
+  functional: [asset_rights_rejection, craft_10_of_10, c2m_full_path, refund_dispute, crm_closed_loop]
+  operational: [role_training_complete, manual_review_effective, restart_understood]
+  non_claims: [no_production_sla, no_real_customer, no_factory_integration]
+training_plan:
+  duration_minutes: 90
+  roles: [craft_approver, quality_approver, sales_role, data_steward]
+  exercise: Complete synthetic order, reject unauthorized asset, advance inquiry
+handoff:
+  artifacts: [this_profile, config_version, test_output, acceptance_record]
+  review_cadence: monthly_role_based_review

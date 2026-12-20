@@ -1,0 +1,55 @@
+version: 1
+maintainer_role: craft_operations
+units: mm
+rules:
+  - key: thickness_mm
+    label: minimum wall thickness
+    processes: [filigree, enamel]
+    min: 0.8
+    reason: "wall thickness {value} mm is below the {min} mm process minimum"
+    suggestion: "Increase wall thickness to at least {min} mm and regenerate the support mesh."
+  - key: stone_mm
+    label: setting aperture
+    processes: [filigree, enamel]
+    max: 8
+    reason: "stone aperture {value} mm exceeds the {max} mm setting capability"
+    suggestion: "Reduce the aperture to {max} mm or split the setting into modules."
+  - key: enamel_zones
+    label: enamel cells
+    processes: [enamel]
+    max: 6
+    reason: "{value} enamel cells exceed the {max}-cell demo kiln fixture"
+    suggestion: "Merge adjacent cells or produce the piece in two firings."
+  - key: mass_g
+    label: cast piece mass
+    processes: [filigree, enamel]
+    max: 25
+    reason: "cast mass {value} g exceeds the {max} g equipment envelope"
+    suggestion: "Hollow non-structural regions and recalculate the mass."
+  - key: relief_depth_mm
+    label: relief cutting depth
+    processes: [cnc_relief, hand_finish]
+    max: 12
+    reason: "relief depth {value} mm exceeds the {max} mm safe tool reach"
+    suggestion: "Reduce depth to {max} mm or divide the relief into registered layers."
+  - key: width_mm
+    label: machine bed width
+    processes: [cnc_relief, hand_finish]
+    max: 300
+    reason: "blank width {value} mm exceeds the {max} mm machine bed"
+    suggestion: "Reduce width or design a two-piece joint within {max} mm."
+  - key: parts
+    label: assembly components
+    processes: [cnc_relief, hand_finish]
+    max: 8
+    reason: "{value} components exceed the {max}-part fixture limit"
+    suggestion: "Combine repeated components before work-order release."
+equipment:
+  jewelry:
+    process: filigree
+    device: SYN-CAST-01
+    tolerance_mm: 0.1
+  hardwood:
+    process: cnc_relief
+    device: SYN-CNC-02
+    tolerance_mm: 0.2

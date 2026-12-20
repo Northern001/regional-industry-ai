@@ -1,0 +1,12 @@
+{
+  "status": "approved",
+  "reviewer_role": "automated policy gate + required human release role",
+  "checks": {
+    "original_assets": true,
+    "synthetic_label": true,
+    "no_exclusive_traditional_claim": true,
+    "subtitles_present": true,
+    "voiceover_present": true
+  },
+  "note": "Demo approval record; production publication still requires named human approval."
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Artesanía original bajo pedido | Far Craft Atlas (Synthetic Demo)</title>
+  <meta name="description" content="Demostración sintética de colaboración artesanal autorizada y pedidos flexibles.">
+  <meta property="og:title" content="Artesanía original bajo pedido">
+  <meta property="og:description" content="Demostración sintética de colaboración artesanal autorizada y pedidos flexibles.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="http://localhost:8000/growth/sites/es/index.html">
+  <link rel="alternate" hreflang="en" href="http://localhost:8000/growth/sites/en/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="http://localhost:8000/growth/sites/zh-CN/index.html">
+  <link rel="alternate" hreflang="es" href="http://localhost:8000/growth/sites/es/index.html">
+</head>
+<body>
+  <main>
+    <p>SYNTHETIC / ANONYMIZED DEMO</p>
+    <h1>Historias artesanales sin fronteras</h1>
+    <p>Demostración sintética de colaboración artesanal autorizada y pedidos flexibles.</p>
+    <nav><a href="../en/index.html">English</a> · <a href="../zh-CN/index.html">简体中文</a> · <a href="../es/index.html">Español</a></nav>
+    <form id="inquiry">
+      <h2>Enviar una consulta sintética</h2>
+      <label>Product <input name="product" value="synthetic craft study"></label>
+      <label>Role alias <input name="contact_alias" value="Synthetic Visitor"></label>
+      <label>Message <textarea name="message" required>Requesting a demo consultation.</textarea></label>
+      <button>Submit</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+  </main>
+  <script>
+    document.querySelector('#inquiry').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const fields = Object.fromEntries(new FormData(event.target));
+      fields.locale = "es";
+      const response = await fetch('/api/growth/inquiries', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(fields)});
+      document.querySelector('#result').textContent = JSON.stringify(await response.json());
+    });
+  </script>
+</body>
+</html>

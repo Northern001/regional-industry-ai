@@ -1,0 +1,12 @@
+[
+  {"concept_id":"C001","name":"Openwork tidal pendant","industry":"jewelry","process":"filigree","features":{"thickness_mm":0.9,"stone_mm":6,"mass_g":12},"expected":"manufacturable"},
+  {"concept_id":"C002","name":"Hairline lattice ring","industry":"jewelry","process":"filigree","features":{"thickness_mm":0.5,"stone_mm":5,"mass_g":8},"expected":"not_manufacturable"},
+  {"concept_id":"C003","name":"Deep ravine panel","industry":"hardwood","process":"cnc_relief","features":{"relief_depth_mm":18,"width_mm":240,"parts":3},"expected":"not_manufacturable"},
+  {"concept_id":"C004","name":"Layered current plaque","industry":"hardwood","process":"cnc_relief","features":{"relief_depth_mm":8,"width_mm":280,"parts":4},"expected":"manufacturable"},
+  {"concept_id":"C005","name":"Four-cell enamel brooch","industry":"jewelry","process":"enamel","features":{"thickness_mm":1.2,"enamel_zones":4,"stone_mm":4,"mass_g":10},"expected":"manufacturable"},
+  {"concept_id":"C006","name":"Nine-cell enamel cuff","industry":"jewelry","process":"enamel","features":{"thickness_mm":1.1,"enamel_zones":9,"stone_mm":3,"mass_g":15},"expected":"not_manufacturable"},
+  {"concept_id":"C007","name":"Contour serving board","industry":"hardwood","process":"cnc_relief","features":{"relief_depth_mm":5,"width_mm":280,"parts":2},"expected":"manufacturable"},
+  {"concept_id":"C008","name":"Oversized landscape frieze","industry":"hardwood","process":"cnc_relief","features":{"relief_depth_mm":8,"width_mm":360,"parts":5},"expected":"not_manufacturable"},
+  {"concept_id":"C009","name":"Hollow horizon pendant","industry":"jewelry","process":"filigree","features":{"thickness_mm":1.0,"stone_mm":7,"mass_g":12},"expected":"manufacturable"},
+  {"concept_id":"C010","name":"Modular ridge box","industry":"hardwood","process":"hand_finish","features":{"relief_depth_mm":6,"width_mm":220,"parts":4},"expected":"manufacturable"}
+]

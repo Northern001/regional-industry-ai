@@ -1,0 +1,28 @@
+jewelry:
+  agent_name: Jewelry Studio Copilot (synthetic)
+  data_boundary: Only synthetic SKU, public craft rules and anonymized inquiry fields; no CAD secrets or customer identity.
+  agent_steps: [retrieve_authorized_craft_note, draft_task_checklist, route_human_approval]
+  knowledge_base:
+    - id: JW-KB-01
+      title: Filigree thickness and casting
+      content: Use the YAML minimum thickness before releasing a synthetic pendant work order.
+    - id: JW-KB-02
+      title: Enamel kiln fixture
+      content: The demonstration fixture accepts six enamel zones and requires craft review.
+  workflow:
+    triggers: [new_design, new_inquiry]
+    steps: [validate_authorization, retrieve_kb, create_task, human_acceptance]
+hardwood:
+  agent_name: Hardwood Workshop Copilot (synthetic)
+  data_boundary: Only synthetic dimensions, public equipment limits and anonymized inquiries; no factory secrets or personal identity.
+  agent_steps: [retrieve_authorized_machining_note, draft_task_checklist, route_human_approval]
+  knowledge_base:
+    - id: HW-KB-01
+      title: CNC relief reach
+      content: Synthetic relief panels must remain within the YAML depth and bed-width capability.
+    - id: HW-KB-02
+      title: Surface inspection
+      content: Inspect grain tear-out and finish on synthetic sample parts before shipment.
+  workflow:
+    triggers: [new_design, new_inquiry]
+    steps: [validate_authorization, retrieve_kb, create_task, human_acceptance]

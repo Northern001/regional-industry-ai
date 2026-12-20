@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>原创区域工艺柔性定制 | Far Craft Atlas (Synthetic Demo)</title>
+  <meta name="description" content="授权工艺共创与预售定制的合成数据演示。">
+  <meta property="og:title" content="原创区域工艺柔性定制">
+  <meta property="og:description" content="授权工艺共创与预售定制的合成数据演示。">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="http://localhost:8000/growth/sites/zh-CN/index.html">
+  <link rel="alternate" hreflang="en" href="http://localhost:8000/growth/sites/en/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="http://localhost:8000/growth/sites/zh-CN/index.html">
+  <link rel="alternate" hreflang="es" href="http://localhost:8000/growth/sites/es/index.html">
+</head>
+<body>
+  <main>
+    <p>SYNTHETIC / ANONYMIZED DEMO</p>
+    <h1>让原创工艺连接全球</h1>
+    <p>授权工艺共创与预售定制的合成数据演示。</p>
+    <nav><a href="../en/index.html">English</a> · <a href="../zh-CN/index.html">简体中文</a> · <a href="../es/index.html">Español</a></nav>
+    <form id="inquiry">
+      <h2>提交合成项目询盘</h2>
+      <label>Product <input name="product" value="synthetic craft study"></label>
+      <label>Role alias <input name="contact_alias" value="Synthetic Visitor"></label>
+      <label>Message <textarea name="message" required>Requesting a demo consultation.</textarea></label>
+      <button>Submit</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+  </main>
+  <script>
+    document.querySelector('#inquiry').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const fields = Object.fromEntries(new FormData(event.target));
+      fields.locale = "zh-CN";
+      const response = await fetch('/api/growth/inquiries', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(fields)});
+      document.querySelector('#result').textContent = JSON.stringify(await response.json());
+    });
+  </script>
+</body>
+</html>

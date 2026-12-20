@@ -1,0 +1,59 @@
+{
+  "title": "Farsight and Farsound: A New Horizon",
+  "rights": "Original synthetic characters and script created for this demo; no exclusive traditional or religious claim.",
+  "synthetic_demo": true,
+  "commercial_model_called": false,
+  "stages": [
+    {
+      "stage": "script",
+      "artifact": "script.snapshot.json"
+    },
+    {
+      "stage": "storyboard",
+      "artifact": "storyboard.json"
+    },
+    {
+      "stage": "character_assets",
+      "artifact": "character_assets.json"
+    },
+    {
+      "stage": "ai_footage_synthetic_demo",
+      "artifact": "ai_footage.json"
+    },
+    {
+      "stage": "voiceover",
+      "artifact": "voiceover.wav"
+    },
+    {
+      "stage": "subtitles",
+      "artifact": "subtitles.srt"
+    },
+    {
+      "stage": "content_review",
+      "artifact": "content_review.json"
+    },
+    {
+      "stage": "final_cut",
+      "artifact": "sample.mp4"
+    }
+  ],
+  "content_review": {
+    "status": "approved",
+    "reviewer_role": "automated policy gate + required human release role",
+    "checks": {
+      "original_assets": true,
+      "synthetic_label": true,
+      "no_exclusive_traditional_claim": true,
+      "subtitles_present": true,
+      "voiceover_present": true
+    },
+    "note": "Demo approval record; production publication still requires named human approval."
+  },
+  "final_cut": {
+    "file": "sample.mp4",
+    "sha256": "1131e47a5421a5b68225ff48d001ebb158a00097178e52371309e03a919c234a",
+    "bytes": 197193,
+    "url": "/ip/output/sample.mp4"
+  },
+  "rerun": "py -3 scripts/generate_ip_sample.py (Windows) or python3 scripts/generate_ip_sample.py (POSIX)"
+}
